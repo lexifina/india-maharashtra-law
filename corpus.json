@@ -1,0 +1,21 @@
+{
+ "corpus": "in/maharashtra/acts",
+ "path": "india/maharashtra/acts",
+ "acts": 50,
+ "future_branch": "future",
+ "publisher": "Law and Judiciary Department, Government of Maharashtra",
+ "name": "Maharashtra",
+ "code": "IN-MH",
+ "language": "en",
+ "coverage": "50 acts, 50 dated versions from 2012-06-15 to 2024-06-07; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2012-06-15",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Law and Judiciary Department, Government of Maharashtra.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
