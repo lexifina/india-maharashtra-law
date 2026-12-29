@@ -15,7 +15,7 @@
  "record_note": "Publisher: Law and Judiciary Department, Government of Maharashtra.",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "file": "(?:.+/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
   "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
  }
 }
